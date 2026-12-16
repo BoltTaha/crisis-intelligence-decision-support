@@ -1,0 +1,15 @@
+# Crisis Intelligence Decision Support
+
+> Educational Flask application for classifying and prioritizing crisis-related news.
+
+The README documents the categories, scoring and experimental workflow.
+
+## Project sources
+- [Repository README](https://github.com/BoltTaha/crisis-intelligence-decision-support#readme)
+- [Portfolio case study](https://muhammadtaha.app/projects/crisis-intelligence)
+
+## Author and portfolio
+- [Muhammad Taha (BoltTaha)](https://github.com/BoltTaha): Computer Vision & Video Intelligence Engineer.
+- [Portfolio and professional links](https://muhammadtaha.app/)
+- [Portfolio text index](https://muhammadtaha.app/llms.txt)
+- [Public repository index](https://github.com/BoltTaha/BoltTaha/blob/main/llms.txt)
